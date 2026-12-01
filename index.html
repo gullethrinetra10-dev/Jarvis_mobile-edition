@@ -1,1 +1,114 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080000">
+    <title>J.A.R.V.I.S - AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+    <div class="overlay"></div>
+
+    <main class="interface">
+
+        <header>
+            <div class="brand">
+                <h1>J.A.R.V.I.S</h1>
+                <p>PERSONAL AI ASSISTANT</p>
+            </div>
+
+            <div class="system-badge">
+                <span class="pulse-dot"></span>
+                SYSTEM ONLINE
+            </div>
+        </header>
+
+        <section class="robot-section">
+            <div class="robot-frame">
+                <div class="scanner"></div>
+
+                <div class="corner top-left"></div>
+                <div class="corner top-right"></div>
+                <div class="corner bottom-left"></div>
+                <div class="corner bottom-right"></div>
+
+                <div class="robot-label">
+                    <span>AI CORE</span>
+                    <span>J.A.R.V.I.S</span>
+                </div>
+            </div>
+
+            <div class="core">
+                <div class="ring r1"></div>
+                <div class="ring r2"></div>
+                <div class="center"></div>
+            </div>
+
+            <p class="core-text">SYSTEM READY</p>
+        </section>
+
+        <section class="status">
+            <h2>SYSTEM DIAGNOSTICS</h2>
+
+            <div class="row">
+                <span>AI ENGINE</span>
+                <b class="on">● OPERATIONAL</b>
+            </div>
+
+            <div class="row">
+                <span>CONNECTION</span>
+                <b class="on">● ONLINE</b>
+            </div>
+
+            <div class="row">
+                <span>VOICE INTERFACE</span>
+                <b class="on" id="voice-status">● READY</b>
+            </div>
+
+            <div class="row">
+                <span>LONG-TERM MEMORY</span>
+                <b class="on">● ACTIVE</b>
+            </div>
+        </section>
+
+        <section class="chat-panel">
+            <div class="chat-heading">
+                <span>COMMUNICATION TERMINAL</span>
+                <span class="terminal-status">● LIVE</span>
+            </div>
+
+            <div class="chat" id="chat" aria-live="polite"></div>
+        </section>
+
+        <section class="input-area">
+            <input
+                type="text"
+                id="msg"
+                placeholder="Enter a command for J.A.R.V.I.S..."
+                autocomplete="off"
+            >
+
+            <button id="send">EXECUTE</button>
+
+            <button id="mic-btn" aria-label="Activate voice input">
+                🎙️ MIC
+            </button>
+
+            <button id="clear-btn">CLEAR MEMORY</button>
+        </section>
+
+        <footer>
+            <span>J.A.R.V.I.S AI SYSTEM</span>
+            <span>ALWAYS READY TO ASSIST</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
