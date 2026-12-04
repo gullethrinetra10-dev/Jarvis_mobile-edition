@@ -6,7 +6,7 @@
 
 // 1. CONFIGURATION
 
-const MODEL = "gemini-2.5-flash";
+const MODEL = "gemini-2.5-flash","gemini-3.1-flash-lite","gemini-3.5";
 
 let API_KEY = localStorage.getItem("jarvis_key") || "";
 
