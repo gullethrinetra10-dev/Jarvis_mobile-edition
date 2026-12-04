@@ -2,113 +2,180 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#080000">
-    <title>J.A.R.V.I.S - AI Assistant</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080909">
+  <title>J.A.R.V.I.S - Personal AI</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="background"></div>
-    <div class="overlay"></div>
+<div class="app">
 
-    <main class="interface">
+  <!-- HEADER -->
+  <header class="topbar">
+    <div>
+      <h1>J.A.R.V.I.S</h1>
+      <p>JUST A RATHER VERY INTELLIGENT SYSTEM</p>
+    </div>
 
-        <header>
-            <div class="brand">
-                <h1>J.A.R.V.I.S</h1>
-                <p>PERSONAL AI ASSISTANT</p>
-            </div>
+    <div class="online">
+      <span class="online-dot"></span>
+      SYSTEM ONLINE
+    </div>
+  </header>
 
-            <div class="system-badge">
-                <span class="pulse-dot"></span>
-                SYSTEM ONLINE
-            </div>
-        </header>
+  <!-- HOLOGRAPHIC CORE -->
+  <section class="core-section">
 
-        <section class="robot-section">
-            <div class="robot-frame">
-                <div class="scanner"></div>
+    <div class="core-container">
 
-                <div class="corner top-left"></div>
-                <div class="corner top-right"></div>
-                <div class="corner bottom-left"></div>
-                <div class="corner bottom-right"></div>
+      <div class="ring ring-1"></div>
+      <div class="ring ring-2"></div>
+      <div class="ring ring-3"></div>
+      <div class="ring ring-4"></div>
+      <div class="ring ring-5"></div>
 
-                <div class="robot-label">
-                    <span>AI CORE</span>
-                    <span>J.A.R.V.I.S</span>
-                </div>
-            </div>
+      <div class="orbit orbit-1"></div>
+      <div class="orbit orbit-2"></div>
 
-            <div class="core">
-                <div class="ring r1"></div>
-                <div class="ring r2"></div>
-                <div class="center"></div>
-            </div>
+      <div class="core">
+        <div class="core-inner">
+          <span>J</span>
+          <small>AI CORE</small>
+        </div>
+      </div>
 
-            <p class="core-text">SYSTEM READY</p>
-        </section>
+      <div class="core-glow"></div>
 
-        <section class="status">
-            <h2>SYSTEM DIAGNOSTICS</h2>
+    </div>
 
-            <div class="row">
-                <span>AI ENGINE</span>
-                <b class="on">● OPERATIONAL</b>
-            </div>
+    <h2>J.A.R.V.I.S</h2>
+    <p class="core-status" id="coreStatus">
+      SYSTEM INITIALIZING...
+    </p>
 
-            <div class="row">
-                <span>CONNECTION</span>
-                <b class="on">● ONLINE</b>
-            </div>
+  </section>
 
-            <div class="row">
-                <span>VOICE INTERFACE</span>
-                <b class="on" id="voice-status">● READY</b>
-            </div>
+  <!-- SYSTEM DIAGNOSTICS -->
+  <section class="panel diagnostics">
 
-            <div class="row">
-                <span>LONG-TERM MEMORY</span>
-                <b class="on">● ACTIVE</b>
-            </div>
-        </section>
+    <h3>SYSTEM DIAGNOSTICS</h3>
 
-        <section class="chat-panel">
-            <div class="chat-heading">
-                <span>COMMUNICATION TERMINAL</span>
-                <span class="terminal-status">● LIVE</span>
-            </div>
+    <div class="diagnostic-row">
+      <span>AI ENGINE</span>
+      <span class="value" id="brainStatus">● WAITING</span>
+    </div>
 
-            <div class="chat" id="chat" aria-live="polite"></div>
-        </section>
+    <div class="diagnostic-row">
+      <span>CONNECTION</span>
+      <span class="value green" id="connectionStatus">● READY</span>
+    </div>
 
-        <section class="input-area">
-            <input
-                type="text"
-                id="msg"
-                placeholder="Enter a command for J.A.R.V.I.S..."
-                autocomplete="off"
-            >
+    <div class="diagnostic-row">
+      <span>VOICE SYSTEM</span>
+      <span class="value green" id="voiceStatus">● STANDBY</span>
+    </div>
 
-            <button id="send">EXECUTE</button>
+    <div class="diagnostic-row">
+      <span>BANKING MODULE</span>
+      <span class="value green">● ACTIVE</span>
+    </div>
 
-            <button id="mic-btn" aria-label="Activate voice input">
-                🎙️ MIC
-            </button>
+  </section>
 
-            <button id="clear-btn">CLEAR MEMORY</button>
-        </section>
+  <!-- GEMINI API -->
+  <section class="panel">
 
-        <footer>
-            <span>J.A.R.V.I.S AI SYSTEM</span>
-            <span>ALWAYS READY TO ASSIST</span>
-        </footer>
+    <h3>AI CONFIGURATION</h3>
 
-    </main>
+    <div class="api-box">
+      <input
+        type="password"
+        id="apiKey"
+        placeholder="Enter Gemini API Key"
+        autocomplete="off"
+      >
 
-    <script src="script.js"></script>
+      <button id="saveKeyBtn">CONNECT</button>
+    </div>
+
+    <button class="secondary-btn" id="changeKeyBtn">
+      CHANGE API KEY
+    </button>
+
+  </section>
+
+  <!-- BANKING MODULE -->
+  <section class="panel banking">
+
+    <h3>BANKING SYSTEM <span>DEMO</span></h3>
+
+    <div class="bank-card">
+      <p>AVAILABLE BALANCE</p>
+      <h2 id="balance">₹10,000.00</h2>
+      <div class="bank-details">
+        <span>ACCOUNT HOLDER</span>
+        <strong>DEMO USER</strong>
+      </div>
+      <div class="bank-details">
+        <span>ACCOUNT NUMBER</span>
+        <strong>XXXX XXXX 2026</strong>
+      </div>
+    </div>
+
+    <div class="bank-actions">
+      <button id="depositBtn">+ DEPOSIT</button>
+      <button id="withdrawBtn">− WITHDRAW</button>
+      <button id="historyBtn">HISTORY</button>
+    </div>
+
+    <div id="transactions" class="transactions">
+      NO TRANSACTIONS YET
+    </div>
+
+  </section>
+
+  <!-- AI CHAT -->
+  <section class="panel assistant">
+
+    <h3>COMMUNICATION INTERFACE</h3>
+
+    <div id="chatBox" class="chat-box">
+      <div class="bot-message">
+        Good day! I am J.A.R.V.I.S.
+        Your personal AI system is ready.
+      </div>
+    </div>
+
+    <div class="chat-controls">
+
+      <input
+        type="text"
+        id="userInput"
+        placeholder="Talk to J.A.R.V.I.S..."
+        autocomplete="off"
+      >
+
+      <button id="sendBtn">SEND</button>
+
+      <button id="voiceBtn" class="voice-btn">
+        🎤
+      </button>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>J.A.R.V.I.S PERSONAL AI SYSTEM</p>
+    <p>HOLOGRAPHIC INTERFACE • 2026</p>
+    <p>DEMO BANKING ONLY</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
-
